@@ -270,3 +270,33 @@ h2 {
 .handover-card { margin: .75rem 0; padding: .85rem; border: 1px solid var(--border, #d8e0e5); border-radius: .5rem; }
 .handover-card h3, .handover-card h4 { margin-block: 0 .5rem; }
 .handover-body { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* ===== 标牌核样 ===== */
+.proof-page .proof-workbench { display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-start; }
+.proof-form { flex: 1 1 380px; background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+.proof-list-panel { flex: 1 1 300px; background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+.proof-page select, .proof-page input { font: inherit; border: 1px solid #9eafa4; border-radius: 6px; padding: 8px; max-width: 100%; }
+.warn-note { background: #fdf3e3; border: 1px solid #e7c88f; color: #7a4a08; border-radius: 8px; padding: 10px 12px; }
+.proof-detail { margin-top: 18px; }
+.proof-detail-head { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+.proof-hint { background: #e7f0d8; color: #2c5320; border-radius: 8px; padding: 8px 12px; }
+.proof-print-area { margin-top: 14px; border: 1px solid var(--border); border-radius: 10px; background: #fff; padding: 18px 20px; max-width: 720px; }
+.proof-sheet-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--border); padding-bottom: 8px; font-weight: 700; letter-spacing: 0.04em; }
+.proof-artwork { font-size: 42px; font-weight: 700; letter-spacing: 0.01em; margin: 12px 0; padding: 18px; text-align: center; border: 1px dashed #9eafa4; border-radius: 8px; background: #fbfdf8; overflow-wrap: anywhere; }
+.proof-sheet-meta { border-top: 1px solid var(--border); padding-top: 10px; font-size: 13px; color: #344e40; }
+.proof-sheet-meta p { margin: 4px 0; }
+.proof-mono { font-family: "IBM Plex Mono", monospace; }
+.proof-slip { margin-top: 10px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; background: #fbfdf8; }
+.proof-glyph { font-size: 22px; font-weight: 700; }
+.handover-fieldset { border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; display: grid; gap: 8px; }
+
+@media print {
+  body { background: #fff; }
+  .app-side, .app-head, body > nav, .proof-page > .page-head, .proof-workbench,
+  .proof-detail-head, .proof-page > .status-legend, .proof-page > [role="status"],
+  .proof-page > .error-text, .proof-detail > .page-desc, .proof-hint,
+  .proof-page nav, .page-foot { display: none !important; }
+  .app-shell, .app-main { display: block; padding: 0; margin: 0; max-width: none; }
+  .proof-detail { margin: 0; }
+  .proof-print-area { border: 0; margin: 0; padding: 0; max-width: none; }
+}
